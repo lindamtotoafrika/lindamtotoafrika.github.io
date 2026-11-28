@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Linda Mtoto Afrika | Protecting & Empowering Every Child</title>
+  <meta name="description" content="Linda Mtoto Afrika is dedicated to protecting, educating, and empowering vulnerable children across Kenya and Africa." />
+  <script src="https://tailwindcss.com"></script>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              green: '#14532d',
+              dark: '#0f3d21',
+              light: '#f0fdf4',
+              gold: '#d97706',
+              amber: '#f59e0b',
+              cream: '#fffbeb',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-stone-50 text-stone-800 antialiased">
+
+  <!-- NAVIGATION BAR -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-stone-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5">
+        <span class="w-9 h-9 rounded-lg bg-brand-green text-white font-extrabold flex items-center justify-center text-lg">L</span>
+        <span class="font-extrabold text-lg sm:text-xl text-brand-green tracking-tight">Linda Mtoto <span class="text-brand-gold">Afrika</span></span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-stone-600">
+        <a href="#about" class="hover:text-brand-green transition">About Us</a>
+        <a href="#programs" class="hover:text-brand-green transition">Programs</a>
+        <a href="#impact" class="hover:text-brand-green transition">Impact</a>
+        <a href="#contact" class="hover:text-brand-green transition">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <button onclick="openDonateModal()" class="bg-brand-gold hover:bg-amber-700 text-white font-bold text-sm px-4 py-2.5 rounded-lg shadow-sm transition cursor-pointer">
+          Donate Now
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="relative bg-brand-green text-white overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-20 sm:py-28 grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <span class="inline-block bg-white/15 text-amber-300 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-5">
+          Child Protection &bull; Education &bull; Hope
+        </span>
+        <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight mb-6">
+          Every Child Deserves a Safe &amp; Bright Future.
+        </h1>
+        <p class="text-green-100 text-lg leading-relaxed mb-8">
+          At <strong>Linda Mtoto Afrika</strong>, we stand in the gap for vulnerable children—defending their rights, keeping them in school, and building stronger communities across Kenya.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <button onclick="openDonateModal()" class="bg-brand-gold hover:bg-amber-600 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg transition cursor-pointer">
+            Support via M-Pesa
+          </button>
+          <a href="#programs" class="bg-white/10 hover:bg-white/20 text-white font-semibold px-6 py-3.5 rounded-xl border border-white/25 transition">
+            Explore Our Work
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero Highlight Card -->
+      <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-7 sm:p-8">
+        <h2 class="text-xl font-bold text-amber-300 mb-3">Why "Linda Mtoto"?</h2>
+        <p class="text-green-50 leading-relaxed mb-6">
+          In Kiswahili, <em>"Linda Mtoto"</em> means <strong>"Protect the Child."</strong> We believe protecting a child today shapes the leaders, builders, and healers of tomorrow's Africa.
+        </p>
+        <div class="grid grid-cols-2 gap-4 pt-4 border-t border-white/15">
+          <div>
+            <p class="text-2xl font-extrabold text-white">100%</p>
+            <p class="text-xs text-green-200">Community-Driven Impact</p>
+          </div>
+          <div>
+            <p class="text-2xl font-extrabold text-amber-300">Kajiado, KE</p>
+            <p class="text-xs text-green-200">Grassroots Rooted</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <span class="text-brand-gold font-bold text-sm uppercase tracking-wider">Who We Are</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-stone-900 mt-2 mb-5">
+          Nurturing Dignity, Safety, and Opportunity for Every Child
+        </h2>
+        <!-- EDIT HERE: Update your foundation story -->
+        <p class="text-stone-600 leading-relaxed mb-4">
+          Linda Mtoto Afrika was founded with a simple conviction: no child should be left behind due to poverty, neglect, or lack of access to basic care. Working closely with parents, schools, and local leaders, we create safe spaces where children can learn, heal, and thrive.
+        </p>
+        <p class="text-stone-600 leading-relaxed mb-6">
+          Through transparent stewardship and grassroots partnerships, every contribution directly supports child welfare programs on the ground.
+        </p>
+        <div class="grid grid-cols-2 gap-4">
+          <div class="p-4 rounded-xl bg-brand-light border border-green-100">
+            <h3 class="font-bold text-brand-green">Our Mission</h3>
+            <p class="text-sm text-stone-600 mt-1">To safeguard, educate, and empower vulnerable children to reach their full potential.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-brand-cream border border-amber-100">
+            <h3 class="font-bold text-brand-gold">Our Vision</h3>
+            <p class="text-sm text-stone-600 mt-1">An Africa where every child grows up safe, valued, educated, and full of hope.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Core Values -->
+      <div class="bg-stone-50 border border-stone-200 rounded-2xl p-8 space-y-5">
+        <h3 class="text-xl font-extrabold text-stone-900">Our Core Values</h3>
+        <div class="flex gap-4">
+          <div class="w-10 h-10 shrink-0 rounded-lg bg-brand-green text-white font-bold flex items-center justify-center">1</div>
+          <div>
+            <h4 class="font-bold text-stone-900">Child-First Protection</h4>
+            <p class="text-sm text-stone-600">Every decision prioritizes the safety, voice, and well-being of the child.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="w-10 h-10 shrink-0 rounded-lg bg-brand-gold text-white font-bold flex items-center justify-center">2</div>
+          <div>
+            <h4 class="font-bold text-stone-900">Transparency &amp; Accountability</h4>
+            <p class="text-sm text-stone-600">Honest reporting and responsible use of every shilling entrusted to us.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="w-10 h-10 shrink-0 rounded-lg bg-brand-green text-white font-bold flex items-center justify-center">3</div>
+          <div>
+            <h4 class="font-bold text-stone-900">Community Partnership</h4>
+            <p class="text-sm text-stone-600">Empowering families and local champions so positive change lasts.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMS SECTION -->
+  <section id="programs" class="py-20 bg-stone-50 border-t border-stone-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-brand-gold font-bold text-sm uppercase tracking-wider">What We Do</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-stone-900 mt-2">Our Three Core Pillars</h2>
+        <p class="text-stone-600 mt-3">Holistic support designed to protect children today and equip them for tomorrow.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Pillar 1 -->
+        <div class="bg-white rounded-2xl p-7 border border-stone-200 shadow-sm hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-xl bg-green-100 text-brand-green flex items-center justify-center text-2xl mb-5">&#128737;</div>
+          <h3 class="text-xl font-bold text-stone-900 mb-3">Child Protection &amp; Advocacy</h3>
+          <p class="text-stone-600 text-sm leading-relaxed">
+            Raising awareness on children's rights, preventing abuse and child labor, and connecting at-risk children with safe shelter and counseling.
+          </p>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="bg-white rounded-2xl p-7 border border-stone-200 shadow-sm hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-xl bg-amber-100 text-brand-gold flex items-center justify-center text-2xl mb-5">&#128218;</div>
+          <h3 class="text-xl font-bold text-stone-900 mb-3">Education &amp; Mentorship</h3>
+          <p class="text-stone-600 text-sm leading-relaxed">
+            Providing school uniforms, books, bursary support, and life-skills mentorship so vulnerable children stay in class and finish school.
+          </p>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="bg-white rounded-2xl p-7 border border-stone-200 shadow-sm hover:shadow-md transition">
