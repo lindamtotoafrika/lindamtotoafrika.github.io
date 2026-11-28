@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Linda Mtoto Afrika | Protect the African Child</title>
+<meta name="description" content="Nairobi, Kenya-based foundation protecting, healing and educating vulnerable boys and girls across Africa.">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={theme:{extend:{fontFamily:{sans:['"Plus Jakarta Sans"','system-ui','sans-serif']},colors:{royal:'#581c87',royal2:'#6b21a8',lilac:'#f3e8ff',lilac2:'#e9d5ff',lilac3:'#c084fc',ink:'#09090b'}}}}
+</script>
+<style type="text/tailwindcss">
+@layer components{
+.sec{@apply max-w-6xl mx-auto px-5 py-20}
+.eyebrow{@apply text-royal font-bold text-xs uppercase tracking-[.2em]}
+.h2{@apply mt-3 text-3xl sm:text-5xl font-extrabold text-ink leading-[1.05]}
+.btn{@apply inline-block rounded-full font-bold px-7 py-3.5 transition text-center}
+.btn-p{@apply bg-royal text-white hover:bg-royal2}
+.card{@apply rounded-3xl p-7}
+.inp{@apply border border-zinc-300 rounded-2xl px-5 py-3.5 w-full bg-white focus:outline-none focus:border-royal}
+.tag{@apply text-xs font-bold bg-lilac text-royal rounded-full px-3 py-1}
+}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);box-sizing:border-box}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:#18181b}
+h1,h2,h3{letter-spacing:-.035em}
+.ph{background:linear-gradient(135deg,#e9d5ff,#c084fc 60%,#581c87)}
+.rv{opacity:0;transform:translateY(20px);transition:.7s}.rv.in{opacity:1;transform:none}
+.lift{transition:.3s}.lift:hover{transform:translateY(-6px);box-shadow:0 24px 50px -20px rgba(88,28,135,.35)}
+.mark{background:linear-gradient(transparent 62%,#e9d5ff 62%)}
+details summary{list-style:none;cursor:pointer}details summary::-webkit-details-marker{display:none}
+</style>
+</head>
+<body class="bg-white antialiased">
+
+<!-- NAV -->
+<header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-zinc-200" style="top:env(safe-area-inset-top,0px)">
+ <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+  <a href="#top" class="flex items-center gap-2.5"><span class="w-9 h-9 rounded-xl bg-royal grid place-items-center text-white font-extrabold text-sm">L<span class="text-lilac3">M</span></span><span class="text-[13px] font-extrabold leading-[1.05]">Linda Mtoto<br><span class="text-royal">Afrika</span></span></a>
+  <nav class="hidden lg:flex gap-7 text-sm font-semibold text-zinc-600"><a href="#about">About</a><a href="#blueprint">Blueprint</a><a href="#programs">Programs</a><a href="#impact">Impact</a><a href="#governance">Governance</a><a href="#contact">Contact</a></nav>
+  <div class="flex items-center gap-2">
+   <!-- EDIT HERE: Child Helpline number -->
+   <a href="tel:116" class="hidden sm:inline-block text-xs font-bold bg-ink text-white rounded-full px-3.5 py-2">Child Helpline 116</a>
+   <a href="#donate" class="btn btn-p !px-5 !py-2.5 text-sm">Donate</a>
+   <button id="mb" class="lg:hidden p-2" aria-label="Menu"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 6h16M3 11h16M3 16h16"/></svg></button>
+  </div>
+ </div>
+ <div id="mn" class="hidden lg:hidden border-t px-5 py-4 grid gap-3 text-sm font-semibold bg-white"><a href="#about">About</a><a href="#blueprint">Blueprint</a><a href="#programs">Programs</a><a href="#impact">Impact</a><a href="#governance">Governance</a><a href="#contact">Contact</a></div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="bg-gradient-to-b from-lilac/80 to-white">
+ <div class="max-w-6xl mx-auto px-5 pt-14 pb-24 lg:pt-24 grid lg:grid-cols-[1.1fr_.9fr] gap-14 items-center">
+  <div class="rv">
+   <span class="inline-block bg-lilac2 text-royal text-xs font-bold rounded-full px-4 py-2">Nairobi, Kenya • Protecting Every African Boy &amp; Girl</span>
+   <h1 class="mt-6 text-[2.6rem] sm:text-6xl lg:text-[4.2rem] font-extrabold text-ink leading-[1.02]">Protect the African child. Restore <span class="mark">dignity</span> to every boy and girl.</h1>
+   <p class="mt-6 text-lg text-zinc-600 leading-relaxed max-w-xl">A Nairobi, Kenya-based foundation working across Africa to rescue, heal, feed and educate vulnerable children, leaving neither the boy child nor the girl child behind.</p>
+   <div class="mt-9 flex flex-wrap gap-3"><a href="#donate" class="btn btn-p shadow-lg shadow-royal/25">Donate via M-Pesa</a><a href="#programs" class="btn border-2 border-ink text-ink hover:bg-ink hover:text-white">Explore Programs</a></div>
+  </div>
+  <div class="relative rv">
+   <!-- EDIT HERE: hero image (hero.jpg) -->
+   <div class="ph rounded-[2.5rem] overflow-hidden aspect-[4/5] shadow-2xl shadow-royal/20"><img src="hero.jpg" alt="Children supported by Linda Mtoto Afrika" class="w-full h-full object-cover" onerror="this.style.display='none'"></div>
+   <div class="absolute -bottom-7 left-3 sm:-left-8 bg-ink text-white rounded-2xl p-5 shadow-2xl max-w-[230px]">
+    <!-- EDIT HERE: floating card figure -->
+    <div class="text-4xl font-extrabold text-[#d8b4fe]">1,500+</div><div class="text-xs text-zinc-300 mt-1">boys &amp; girls rescued and supported</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- IMPACT -->
+<section id="impact" class="bg-ink text-white mt-6">
+ <div class="max-w-6xl mx-auto px-5 py-14 grid grid-cols-2 lg:grid-cols-4 gap-10">
+  <!-- EDIT HERE: change data-n (number) and the visible text -->
+  <div><div class="text-4xl sm:text-5xl font-extrabold text-[#d8b4fe]"><span class="cnt" data-n="1500">1,500+</span></div><p class="mt-2 text-sm text-zinc-400">Boys &amp; Girls Rescued &amp; Supported</p></div>
+  <div><div class="text-4xl sm:text-5xl font-extrabold"><span class="cnt" data-n="3200">3,200+</span></div><p class="mt-2 text-sm text-zinc-400">Trauma Counseling &amp; Mentorship Sessions</p></div>
+  <div><div class="text-4xl sm:text-5xl font-extrabold text-[#d8b4fe]"><span class="cnt" data-n="20">20+</span></div><p class="mt-2 text-sm text-zinc-400">Partner Children’s Homes &amp; Schools</p></div>
+  <div><div class="text-4xl sm:text-5xl font-extrabold"><span class="cnt" data-n="18000">18,000+</span></div><p class="mt-2 text-sm text-zinc-400">Nutritious Meals &amp; School Kits Delivered</p></div>
+ </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="sec">
+ <div class="rv grid lg:grid-cols-2 gap-10 items-end">
+  <div><p class="eyebrow">About Us</p><h2 class="h2">Linda Mtoto Afrika means <span class="text-royal">Protect the African Child.</span></h2></div>
+  <p class="text-zinc-600 leading-relaxed">We are a foundation headquartered in Nairobi, Kenya, serving vulnerable children across Africa, from urban informal settlements to rural counties. We stand equally for the boy child and the girl child, confronting FGM, child marriage, street vulnerability, neglect and emotional trauma.</p>
+ </div>
+ <div class="mt-12 grid md:grid-cols-2 gap-5">
+  <div class="rv card !p-9 bg-lilac"><span class="eyebrow">Vision</span><p class="mt-4 text-xl sm:text-2xl font-bold leading-snug">An Africa where every boy and girl grows up safe, healed, educated, and empowered with full human dignity.</p></div>
+  <div class="rv card !p-9 border-2 border-royal"><span class="eyebrow">Mission</span><p class="mt-4 text-zinc-700 leading-relaxed">To rescue, protect, and holistically nurture vulnerable boys and girls through anti-FGM and child rights advocacy, trauma-informed counseling, children’s home partnerships, nutrition, and equitable access to quality education.</p></div>
+ </div>
+ <div class="mt-5 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+  <div class="rv lift card bg-zinc-50"><b class="text-royal text-sm">01</b><h3 class="font-extrabold mt-8">Equal Dignity for Boys &amp; Girls</h3></div>
+  <div class="rv lift card bg-zinc-50"><b class="text-royal text-sm">02</b><h3 class="font-extrabold mt-8">Trauma-Informed Healing</h3></div>
+  <div class="rv lift card bg-zinc-50"><b class="text-royal text-sm">03</b><h3 class="font-extrabold mt-8">Radical Transparency</h3></div>
+  <div class="rv lift card bg-ink text-white"><b class="text-lilac3 text-sm">04</b><h3 class="font-extrabold mt-8">Safeguarding &amp; Accountability</h3></div>
+ </div>
+</section>
+
+<!-- BLUEPRINT -->
+<section id="blueprint" class="bg-lilac/70"><div class="sec">
+ <div class="rv max-w-2xl"><p class="eyebrow">Our Blueprint</p><h2 class="h2">From M-Pesa to a child’s future, in three steps.</h2></div>
+ <div class="mt-12 grid md:grid-cols-3 gap-5">
+  <div class="rv lift card !p-8 bg-white"><div class="w-12 h-12 rounded-2xl bg-royal text-white grid place-items-center font-extrabold">01</div><h3 class="mt-6 text-xl font-extrabold">Rescue &amp; Safe Placement</h3><p class="mt-3 text-zinc-600 text-sm leading-relaxed">Rapid child rescue response, anti-FGM intervention, and placement into vetted partner children’s homes and safe shelters.</p></div>
+  <div class="rv lift card !p-8 bg-white"><div class="w-12 h-12 rounded-2xl bg-royal text-white grid place-items-center font-extrabold">02</div><h3 class="mt-6 text-xl font-extrabold">Trauma Healing &amp; Nourishment</h3><p class="mt-3 text-zinc-600 text-sm leading-relaxed">Professional psychosocial counseling, emotional trauma recovery, healthcare, and daily nutritious meals.</p></div>
+  <div class="rv lift card !p-8 bg-ink text-white"><div class="w-12 h-12 rounded-2xl bg-lilac3 text-ink grid place-items-center font-extrabold">03</div><h3 class="mt-6 text-xl font-extrabold">Education, Mentorship &amp; Reintegration</h3><p class="mt-3 text-zinc-300 text-sm leading-relaxed">School placement, uniforms, bursaries, and gender-specific life-skills mentorship for long-term independence.</p></div>
+ </div>
+</div></section>
+
+<!-- PROGRAMS -->
+<section id="programs" class="sec">
+ <div class="rv"><p class="eyebrow">Holistic Programs</p><h2 class="h2">Four pillars of care.</h2></div>
+ <div class="mt-12 grid md:grid-cols-2 gap-6">
+  <article class="rv lift rounded-3xl border border-zinc-200 overflow-hidden"><!-- EDIT HERE: program1.jpg -->
+   <div class="ph aspect-[16/10]"><img src="program1.jpg" alt="Child rescue and anti-FGM protection" class="w-full h-full object-cover" onerror="this.style.display='none'"></div>
+   <div class="p-7"><span class="tag">Protection</span><h3 class="mt-4 text-xl font-extrabold">Child Rescue &amp; Anti-FGM Protection</h3><p class="mt-3 text-zinc-600 text-sm leading-relaxed">Rapid response for children facing Female Genital Mutilation (FGM), child marriage, abuse, and abandonment, working with local authorities and community champions to safeguard girls and boys at risk.</p></div></article>
+  <article class="rv lift rounded-3xl border border-zinc-200 overflow-hidden"><!-- EDIT HERE: program2.jpg -->
+   <div class="ph aspect-[16/10]"><img src="program2.jpg" alt="Trauma counseling" class="w-full h-full object-cover" onerror="this.style.display='none'"></div>
+   <div class="p-7"><span class="tag">Healing</span><h3 class="mt-4 text-xl font-extrabold">Trauma Handling &amp; Psychosocial Counseling</h3><p class="mt-3 text-zinc-600 text-sm leading-relaxed">Professional trauma-informed therapy, emotional healing circles, and mental health support helping survivors recover from abuse, grief, and street trauma.</p></div></article>
+  <article class="rv lift rounded-3xl border border-zinc-200 overflow-hidden"><!-- EDIT HERE: program3.jpg -->
+   <div class="ph aspect-[16/10]"><img src="program3.jpg" alt="Children’s homes partnerships" class="w-full h-full object-cover" onerror="this.style.display='none'"></div>
+   <div class="p-7"><span class="tag">Shelter</span><h3 class="mt-4 text-xl font-extrabold">Children’s Homes &amp; Orphanage Partnerships</h3><p class="mt-3 text-zinc-600 text-sm leading-relaxed">Strengthening vetted rescue centers and orphanages with food supplies, bedding, capacity building, and safeguarding standards so children experience family-like dignity.</p></div></article>
+  <article class="rv lift rounded-3xl border border-zinc-200 overflow-hidden"><!-- EDIT HERE: program4.jpg -->
+   <div class="ph aspect-[16/10]"><img src="program4.jpg" alt="Education and empowerment" class="w-full h-full object-cover" onerror="this.style.display='none'"></div>
+   <div class="p-7"><span class="tag">Education</span><h3 class="mt-4 text-xl font-extrabold">Education &amp; Boy/Girl Empowerment</h3><p class="mt-3 text-zinc-600 text-sm leading-relaxed">Keeping vulnerable boys and girls in school through bursaries, uniforms, school feeding, and dedicated mentorship programs that build confidence, character, and leadership.</p></div></article>
+ </div>
+</section>
+
+<!-- GOVERNANCE -->
+<section id="governance" class="bg-zinc-50 border-y border-zinc-200"><div class="sec">
+ <div class="rv max-w-2xl"><p class="eyebrow">Governance &amp; Trust</p><h2 class="h2">Accountable to every child and every donor.</h2></div>
+ <div class="mt-10 grid md:grid-cols-2 gap-5">
+  <div class="rv card !p-8 bg-white border border-lilac2"><h3 class="font-extrabold text-lg">Official Registration</h3><!-- EDIT HERE: registration number -->
+   <p class="mt-2 text-sm text-zinc-600">NGO / Organization Reg. No: [EDIT HERE] | HQ: Nairobi, Kenya</p>
+   <!-- EDIT HERE: report link -->
+   <a href="#" class="btn btn-p mt-5 !py-3 text-sm">Annual Impact Report ↗</a></div>
+  <div class="rv card !p-8 bg-ink text-white"><span class="inline-block bg-lilac3 text-ink text-[11px] font-extrabold rounded-full px-3 py-1">ZERO-TOLERANCE POLICY</span><h3 class="mt-4 font-extrabold text-lg">Child Safeguarding Policy</h3><p class="mt-2 text-sm text-zinc-300 leading-relaxed">Every staff member, volunteer and partner is vetted, trained and bound by our zero-tolerance stance on abuse and exploitation.</p></div>
+ </div>
+ <div class="mt-5 grid sm:grid-cols-3 gap-5"><!-- EDIT HERE: leadership names -->
+  <div class="rv lift card bg-white border text-center"><div class="w-20 h-20 mx-auto rounded-full bg-lilac2"></div><h3 class="mt-4 font-extrabold">[Name]</h3><p class="text-sm text-royal font-semibold">Founder &amp; Executive Director</p></div>
+  <div class="rv lift card bg-white border text-center"><div class="w-20 h-20 mx-auto rounded-full bg-zinc-300"></div><h3 class="mt-4 font-extrabold">[Name]</h3><p class="text-sm text-royal font-semibold">Head of Child Protection &amp; Counseling</p></div>
+  <div class="rv lift card bg-white border text-center"><div class="w-20 h-20 mx-auto rounded-full bg-lilac3"></div><h3 class="mt-4 font-extrabold">[Name]</h3><p class="text-sm text-royal font-semibold">Finance &amp; Partnerships Lead</p></div>
+ </div>
+ <p class="mt-12 text-xs font-bold uppercase tracking-[.2em] text-zinc-500">Partner Children’s Homes &amp; Supporters</p>
+ <!-- EDIT HERE: partner names or logos -->
+ <div class="mt-4 grid grid-cols-2 sm:grid-cols-4 gap-3 text-center text-sm font-bold text-zinc-400"><div class="bg-white rounded-2xl py-5 border">Partner 1</div><div class="bg-white rounded-2xl py-5 border">Partner 2</div><div class="bg-white rounded-2xl py-5 border">Partner 3</div><div class="bg-white rounded-2xl py-5 border">Partner 4</div></div>
+</div></section>
+
+<!-- DONATE -->
+<section id="donate" class="sec grid lg:grid-cols-2 gap-12 items-start">
+ <div class="rv">
+  <p class="eyebrow">Give Today</p><h2 class="h2">Choose the difference you make.</h2>
+  <div class="mt-8 flex flex-wrap gap-2.5">
+   <button data-i="0" class="tier rounded-full px-6 py-3 text-sm font-bold border-2 border-royal transition">KES 500</button>
+   <button data-i="1" class="tier rounded-full px-6 py-3 text-sm font-bold border-2 border-royal transition">KES 2,000</button>
+   <button data-i="2" class="tier rounded-full px-6 py-3 text-sm font-bold border-2 border-royal transition">KES 5,000</button>
+   <button data-i="3" class="tier rounded-full px-6 py-3 text-sm font-bold border-2 border-royal transition">Custom</button>
+  </div>
+  <div class="mt-6 card bg-ink text-white"><div id="ta" class="text-4xl font-extrabold text-[#d8b4fe]"></div><p id="tt" class="mt-2 text-zinc-300 leading-relaxed"></p></div>
+ </div>
+ <div class="rv rounded-[2rem] border-2 border-royal p-7 sm:p-8 shadow-2xl shadow-royal/15">
+  <div class="flex items-center justify-between"><h3 class="text-2xl font-extrabold text-royal">Lipa na M-Pesa</h3><span class="text-[11px] font-extrabold bg-royal text-white rounded-full px-3 py-1">M-PESA</span></div>
+  <div class="mt-6 space-y-3">
+   <div class="flex items-center justify-between bg-lilac rounded-2xl p-5"><div><div class="text-xs text-zinc-500 font-semibold">Paybill / Till Number</div><!-- EDIT HERE: M-Pesa number --><div id="till" class="text-3xl font-extrabold">000000</div></div><button class="copy bg-royal text-white text-xs font-bold rounded-full px-5 py-2.5" data-t="till">Copy</button></div>
+   <div class="flex items-center justify-between bg-lilac rounded-2xl p-5"><div><div class="text-xs text-zinc-500 font-semibold">Account Name</div><!-- EDIT HERE: account name --><div id="acc" class="text-xl font-extrabold">LINDA MTOTO</div></div><button class="copy bg-royal text-white text-xs font-bold rounded-full px-5 py-2.5" data-t="acc">Copy</button></div>
+  </div>
+  <!-- EDIT HERE: WhatsApp number (digits only, with country code) -->
+  <a href="https://wa.me/254700000000?text=Hello%20Linda%20Mtoto%20Afrika%2C%20I%20have%20just%20donated%20via%20M-Pesa." target="_blank" rel="noopener" class="btn mt-5 block bg-ink text-white hover:bg-zinc-800">Confirm on WhatsApp</a>
+ </div>
+</section>
+
+<!-- FAQ -->
+<section class="max-w-3xl mx-auto px-5 pb-20">
+ <h2 class="rv text-3xl sm:text-4xl font-extrabold">Donor questions</h2>
+ <!-- EDIT HERE: FAQ answers -->
+ <div class="mt-8 divide-y border-y">
+  <details class="py-5"><summary class="font-bold">How is my gift used?</summary><p class="mt-3 text-sm text-zinc-600 leading-relaxed">Gifts fund rescue, counseling, meals and education for children in our programs and partner homes.</p></details>
+  <details class="py-5"><summary class="font-bold">Will I get a receipt or report?</summary><p class="mt-3 text-sm text-zinc-600 leading-relaxed">Send your M-Pesa confirmation on WhatsApp and we will acknowledge your gift. Our annual impact report is published each year.</p></details>
+  <details class="py-5"><summary class="font-bold">How do you protect children’s privacy?</summary><p class="mt-3 text-sm text-zinc-600 leading-relaxed">We never publish identifying details of children. Images are shared only with consent and safeguarding review.</p></details>
+ </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="bg-lilac/70"><div class="max-w-3xl mx-auto px-5 py-20">
+ <div class="rv"><p class="eyebrow">Get Involved</p><h2 class="h2">Partner, volunteer or report a child in need.</h2></div>
+ <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="rv mt-10 bg-white rounded-[2rem] p-6 sm:p-9 grid gap-4 shadow-xl shadow-royal/10">
+  <input type="hidden" name="form-name" value="contact"><p class="hidden"><label>Leave blank <input name="bot-field"></label></p>
+  <input required name="name" placeholder="Full name" class="inp">
+  <input required type="email" name="email" placeholder="Email" class="inp">
+  <input name="phone" placeholder="Phone / WhatsApp" class="inp">
+  <select name="interest" class="inp"><option>Donate / Sponsor a Child</option><option>Partner Children’s Home</option><option>Volunteer / Counselor</option><option>Report a Child in Need</option></select>
+  <textarea required name="message" rows="4" placeholder="Your message" class="inp"></textarea>
+  <button class="btn btn-p">Send Message</button>
+ </form>
+</div></section>
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-ink text-zinc-300">
+ <div class="max-w-6xl mx-auto px-5 py-14 grid md:grid-cols-3 gap-10 text-sm">
+  <div><div class="text-white font-extrabold text-l
