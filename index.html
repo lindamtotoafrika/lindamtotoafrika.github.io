@@ -109,6 +109,7 @@ details summary{list-style:none;cursor:pointer}details summary::-webkit-details-
 </div></section>
 
 <!-- PROGRAMS -->
+<a href="#shop">Shop</a>
 <section id="programs" class="sec">
  <div class="rv"><p class="eyebrow">Holistic Programs</p><h2 class="h2">Four pillars of care.</h2></div>
  <div class="mt-12 grid md:grid-cols-2 gap-6">
@@ -168,7 +169,62 @@ details summary{list-style:none;cursor:pointer}details summary::-webkit-details-
  <!-- EDIT HERE: partner names or logos -->
  <div class="mt-4 grid grid-cols-2 sm:grid-cols-4 gap-3 text-center text-sm font-bold text-zinc-400"><div class="bg-white rounded-2xl py-5 border">Partner 1</div><div class="bg-white rounded-2xl py-5 border">Partner 2</div><div class="bg-white rounded-2xl py-5 border">Partner 3</div><div class="bg-white rounded-2xl py-5 border">Partner 4</div></div>
 </div></section>
-
+<!-- SHOP / MERCH -->
+<section id="shop" class="bg-lilac/70"><div class="sec">
+ <div class="rv max-w-2xl"><p class="eyebrow">Support Through Merch</p><h2 class="h2">Wear the cause. Fund a child’s future.</h2>
+ <p class="mt-4 text-zinc-600 leading-relaxed">Every item you buy supports our work. <b class="text-royal">Get a free 2027 calendar with every purchase.</b></p></div>
+ <div id="shop-grid" class="mt-12 grid grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6"></div>
+ <!-- EDIT HERE: calendar image (6_calendar_2027.png) -->
+ <div class="rv mt-6 flex items-center gap-4 sm:gap-6 bg-white rounded-3xl border-2 border-dashed border-royal p-4 sm:p-6">
+  <div class="ph w-24 h-24 sm:w-32 sm:h-32 rounded-2xl overflow-hidden shrink-0"><img src="6_calendar_2027.png" alt="2027 calendar" class="w-full h-full object-cover" onerror="this.style.display='none'"></div>
+  <div><span class="text-[11px] font-extrabold bg-royal text-white rounded-full px-3 py-1">FREE GIFT</span><h3 class="mt-2 text-lg sm:text-xl font-extrabold">2027 Wall Calendar</h3><p class="text-sm text-zinc-600">Free with every merchandise purchase.</p></div>
+ </div>
+ <div class="rv mt-6 card !p-7 bg-ink text-white">
+  <div class="flex items-center justify-between"><h3 class="text-xl font-extrabold">Your order</h3><button id="clr" class="text-xs text-zinc-400 underline">Clear</button></div>
+  <div id="lines" class="mt-3 text-sm text-zinc-300 space-y-1">Nothing added yet.</div>
+  <div class="mt-4 flex items-center justify-between border-t border-white/15 pt-4"><span class="text-zinc-400 text-sm">Total</span><span id="tot" class="text-3xl font-extrabold text-[#d8b4fe]">KES 0</span></div>
+  <a id="buy" href="#shop" target="_blank" rel="noopener" class="btn bg-lilac3 text-ink hover:bg-lilac2 mt-5 block opacity-50 pointer-events-none">Buy via WhatsApp</a>
+  <p class="mt-3 text-xs text-zinc-400 leading-relaxed">Then pay with <a href="#donate" class="underline text-lilac3">Lipa na M-Pesa</a> and send us your confirmation. Free 2027 calendar included. Delivery details are agreed on WhatsApp.</p>
+ </div>
+</div>
+<script>
+(function(){
+ // EDIT HERE: products (name, price in KES, image file name)
+ const items=[
+  {n:'Hoodie',p:2000,i:'2_hoodie.png'},
+  {n:'T-Shirt',p:1000,i:'1_tshirt.png'},
+  {n:'Cap',p:500,i:'3_cap.png'},
+  {n:'Notebook',p:500,i:'7_notebook.png'},
+  {n:'Wristband',p:200,i:'5_wristbands.png'},
+  {n:'Pen',p:50,i:'4_pens.png'}];
+ // EDIT HERE: WhatsApp number for orders (digits only, with country code)
+ const wa='254700000000';
+ const q=items.map(()=>0),g=document.getElementById('shop-grid');
+ const fmt=n=>'KES '+n.toLocaleString('en-US');
+ g.innerHTML=items.map((it,k)=>`<div class="rv lift bg-white rounded-3xl overflow-hidden border border-lilac2 flex flex-col">
+  <div class="ph aspect-square"><img src="${it.i}" alt="${it.n}" class="w-full h-full object-cover" onerror="this.style.display='none'"></div>
+  <div class="p-4 sm:p-5 flex-1 flex flex-col"><h3 class="font-extrabold">${it.n}</h3><p class="text-royal font-extrabold mt-1">${fmt(it.p)}</p>
+  <div class="mt-auto pt-4 flex items-center justify-between gap-2">
+   <div class="flex items-center gap-2"><button data-k="${k}" data-d="-1" class="w-8 h-8 rounded-full border-2 border-royal text-royal font-bold" aria-label="Remove one">−</button><span class="q font-extrabold w-5 text-center">0</span></div>
+   <button data-k="${k}" data-d="1" class="bg-royal hover:bg-royal2 text-white text-xs font-bold rounded-full px-4 py-2.5">+ Add</button>
+  </div></div></div>`).join('');
+ const lines=document.getElementById('lines'),tot=document.getElementById('tot'),buy=document.getElementById('buy');
+ function up(){
+  let t=0,ls=[];
+  items.forEach((it,k)=>{g.querySelectorAll('.q')[k].textContent=q[k];if(q[k]){t+=q[k]*it.p;ls.push(q[k]+' x '+it.n+' = '+fmt(q[k]*it.p))}});
+  lines.innerHTML=ls.length?ls.map(l=>'<div>'+l+'</div>').join('')+'<div class="text-lilac3 font-bold">+ 1 x FREE 2027 Calendar</div>':'Nothing added yet.';
+  tot.textContent=fmt(t);
+  if(t){
+   const till=document.getElementById('till');
+   const msg='Hello Linda Mtoto Afrika, I would like to order:\n'+ls.join('\n')+'\nTotal: '+fmt(t)+'\nPlease include my FREE 2027 calendar.\nI will pay via M-Pesa'+(till?' (Till/Paybill '+till.textContent.trim()+')':'')+'. Please confirm delivery details.';
+   buy.href='https://wa.me/'+wa+'?text='+encodeURIComponent(msg);buy.classList.remove('opacity-50','pointer-events-none');
+  }else{buy.href='#shop';buy.classList.add('opacity-50','pointer-events-none')}
+ }
+ g.onclick=e=>{const b=e.target.closest('button[data-k]');if(!b)return;const k=+b.dataset.k;q[k]=Math.max(0,q[k]+(+b.dataset.d));up()};
+ document.getElementById('clr').onclick=()=>{q.fill(0);up()};
+})();
+</script>
+</section>
 <!-- DONATE -->
 <section id="donate" class="sec grid lg:grid-cols-2 gap-12 items-start">
  <div class="rv">
