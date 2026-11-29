@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
+ <link rel="icon" href="logoicon.jpg">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -23,27 +24,7 @@ tailwind.config={theme:{extend:{fontFamily:{sans:['"Plus Jakarta Sans"','system-
 .eyebrow{@apply text-royal font-bold text-xs uppercase tracking-[.2em]}
 .h2{@apply mt-3 text-3xl sm:text-5xl font-extrabold text-ink leading-[1.05]}
 .btn{@apply inline-block rounded-full font-bold px-7 py-3.5 transition text-center}
-.btn-p{@apply bg-royal text-white hover:bg-royal2}
-.card{@apply rounded-3xl p-7}
-.inp{@apply border border-zinc-300 rounded-2xl px-5 py-3.5 w-full bg-white focus:outline-none focus:border-royal}
-.tag{@apply text-xs font-bold bg-lilac text-royal rounded-full px-3 py-1}
-}
-:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);box-sizing:border-box}
-body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:#18181b}
-h1,h2,h3{letter-spacing:-.035em}
-.ph{background:linear-gradient(135deg,#e9d5ff,#c084fc 60%,#581c87)}
-.rv{opacity:0;transform:translateY(20px);transition:.7s}.rv.in{opacity:1;transform:none}
-.lift{transition:.3s}.lift:hover{transform:translateY(-6px);box-shadow:0 24px 50px -20px rgba(88,28,135,.35)}
-.mark{background:linear-gradient(transparent 62%,#e9d5ff 62%)}
-details summary{list-style:none;cursor:pointer}details summary::-webkit-details-marker{display:none}
-</style>
-</head>
-<body class="bg-white antialiased">
-
-<!-- NAV -->
-<header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-zinc-200" style="top:env(safe-area-inset-top,0px)">
- <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
-  <a href="#top" class="flex items-center gap-2.5"><span class="w-9 h-9 rounded-xl bg-royal grid place-items-center text-white font-extrabold text-sm">L<span class="text-lilac3">M</span></span><span class="text-[13px] font-extrabold leading-[1.05]">Linda Mtoto<br><span class="text-royal">Afrika</span></span></a>
+ 
   <nav class="hidden lg:flex gap-7 text-sm font-semibold text-zinc-600"><a href="#about">About</a><a href="#blueprint">Blueprint</a><a href="#programs">Programs</a><a href="#impact">Impact</a><a href="#governance">Governance</a><a href="#contact">Contact</a></nav>
   <div class="flex items-center gap-2">
    <!-- EDIT HERE: Child Helpline number -->
@@ -89,6 +70,7 @@ details summary{list-style:none;cursor:pointer}details summary::-webkit-details-
 
 <!-- ABOUT -->
 <section id="about" class="sec">
+ <div class="rv mt-10 flex justify-center"><img src="logoicon.jpg" alt="Linda Mtoto Afrika" class="h-48 sm:h-60 w-auto" onerror="this.style.display='none'"></div>
  <div class="rv grid lg:grid-cols-2 gap-10 items-end">
   <div><p class="eyebrow">About Us</p><h2 class="h2">Linda Mtoto Afrika means <span class="text-royal">Protect the African Child.</span></h2></div>
   <p class="text-zinc-600 leading-relaxed">We are a foundation headquartered in Nairobi, Kenya, serving vulnerable children across Africa, from urban informal settlements to rural counties. We stand equally for the boy child and the girl child, confronting FGM, child marriage, street vulnerability, neglect sexual offenses / violence /abuse / assault and emotional trauma.</p>
@@ -382,7 +364,8 @@ Sometimes, changing a child's life begins with giving them a safe place to call 
 <!-- FOOTER -->
 <footer class="bg-ink text-zinc-300">
  <div class="max-w-6xl mx-auto px-5 py-14 grid md:grid-cols-3 gap-10 text-sm">
-    <div><div class="text-white font-extrabold text-lg">Linda Mtoto Afrika</div><p class="mt-3 text-zinc-400 leading-relaxed">Protect the African Child. A Nairobi, Kenya-based foundation serving children across Africa.</p></div>
+    <div><div class="inline-block bg-white rounded-2xl p-3"><img src="logo.png" alt="Linda Mtoto Afrika" class="h-24 w-auto block" onerror="this.parentElement.style.display='none'"></div>
+<div class="mt-3 text-white font-extrabold text-lg">Linda Mtoto Afrika</div><p class="mt-3 text-zinc-400 leading-relaxed">Protect the African Child. A Nairobi, Kenya-based foundation serving children across Africa.</p></div>
   <div class="space-y-1.5"><div class="text-white font-bold mb-2">Contact</div><!-- EDIT HERE: address, phone, email -->
    <p>Headquarters: Nairobi, Kenya</p><p>Phone / WhatsApp: <a href="tel:+254725710838">+254 725 710 838</a></p><p><a href="mailto:lindamtotoafrika@gmail.com">lindamtotoafrika@gmail.com</a></p></div>
   <div><div class="text-white font-bold mb-2">Follow</div><!-- EDIT HERE: social links -->
@@ -418,6 +401,30 @@ $$('.copy').forEach(b=>b.onclick=async()=>{
  try{await navigator.clipboard.writeText(txt)}catch(e){const r=document.createRange();r.selectNode(el);getSelection().removeAllRanges();getSelection().addRange(r);document.execCommand('copy')}
  const o=b.textContent;b.textContent='Copied!';setTimeout(()=>b.textContent=o,1500);
 });
+</script>
+ 
+<!-- DONATE HEART BUTTON -->
+<style>
+@keyframes dHeartIn{0%{transform:scale(0) rotate(-20deg);opacity:0}60%{transform:scale(1.25) rotate(8deg);opacity:1}100%{transform:scale(1) rotate(0)}}
+@keyframes dHeartBeat{0%,100%{transform:scale(1)}14%{transform:scale(1.25)}28%{transform:scale(1)}42%{transform:scale(1.15)}}
+#dHeart{animation:dHeartIn .6s ease forwards;transition:opacity .3s}
+#dHeart.beat svg{animation:dHeartBeat 1.2s ease 2}
+</style>
+<a id="dHeart" href="#donate" aria-label="Donate" class="hidden fixed bottom-5 right-4 z-[60] flex items-center gap-2">
+ <span class="bg-royal text-white text-xs font-bold rounded-full px-3 py-1.5 shadow-lg">Donate</span>
+ <span class="w-12 h-12 rounded-full bg-white shadow-xl border border-lilac2 grid place-items-center">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="#581c87"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+ </span>
+</a>
+<script>
+(function(){
+ var h=document.getElementById('dHeart'),d=document.getElementById('donate');
+ // EDIT HERE: pops up after 4 seconds, then beats every 15 seconds
+ setTimeout(function(){h.classList.remove('hidden')},4000);
+ setInterval(function(){h.classList.remove('beat');void h.offsetWidth;h.classList.add('beat')},15000);
+ // hides itself while the visitor is on the Donate section
+ addEventListener('scroll',function(){if(!d)return;var r=d.getBoundingClientRect(),on=r.top<innerHeight&&r.bottom>0;h.style.opacity=on?'0':'1';h.style.pointerEvents=on?'none':'auto'},{passive:true});
+})();
 </script>
 </body>
 </html>
