@@ -419,12 +419,13 @@ $$('.copy').forEach(b=>b.onclick=async()=>{
 <script>
 (function(){
  var h=document.getElementById('dHeart'),d=document.getElementById('donate');
- // EDIT HERE: pops up after 4 seconds, then beats every 15 seconds
+ // EDIT HERE: pops up after 2 seconds, then beats every 15 seconds
  setTimeout(function(){h.classList.remove('hidden')},4000);
  setInterval(function(){h.classList.remove('beat');void h.offsetWidth;h.classList.add('beat')},15000);
  // hides itself while the visitor is on the Donate section
  addEventListener('scroll',function(){if(!d)return;var r=d.getBoundingClientRect(),on=r.top<innerHeight&&r.bottom>0;h.style.opacity=on?'0':'1';h.style.pointerEvents=on?'none':'auto'},{passive:true});
 })();
+ 
 </script>
 </body>
 </html>
