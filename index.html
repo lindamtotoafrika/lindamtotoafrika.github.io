@@ -72,7 +72,7 @@ tailwind.config={theme:{extend:{fontFamily:{sans:['"Plus Jakarta Sans"','system-
 <!-- ABOUT -->
 <section id="about" class="sec">
  <div class="rv mt-10 flex justify-center"><img src="logoicon.jpg" alt="Linda Mtoto Afrika" class="h-48 sm:h-60 w-auto" onerror="this.style.display='none'"></div>
- <div class="rv grid lg:grid-cols-2 gap-10 items-end">
+ <div class="rv grid lg:grid-7cols-2 gap-10 items-end">
   <div><p class="eyebrow">About Us</p><h2 class="h2">Linda Mtoto Afrika means <span class="text-royal">Protect the African Child.</span></h2></div>
   <p class="text-zinc-600 leading-relaxed">We are a foundation headquartered in Nairobi, Kenya, serving vulnerable children across Africa, from urban informal settlements to rural counties. We stand equally for the boy child and the girl child, confronting FGM, child marriage, street vulnerability, neglect sexual offenses / violence /abuse / assault and emotional trauma.</p>
  </div>
@@ -402,6 +402,8 @@ $$('.copy').forEach(b=>b.onclick=async()=>{
  try{await navigator.clipboard.writeText(txt)}catch(e){const r=document.createRange();r.selectNode(el);getSelection().removeAllRanges();getSelection().addRange(r);document.execCommand('copy')}
  const o=b.textContent;b.textContent='Copied!';setTimeout(()=>b.textContent=o,1500);
 });
+</script>
+
 </script>
 </body>
 </html>
