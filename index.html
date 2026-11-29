@@ -373,6 +373,28 @@ Sometimes, changing a child's life begins with giving them a safe place to call 
  </div>
  <div class="border-t border-zinc-800 py-5 text-center text-xs text-zinc-500">© <span id="yr"></span> Linda Mtoto Afrika. All rights reserved.</div>
 </footer>
+ <!-- DONATE HEART BUTTON -->
+<style>
+@keyframes dHeartIn{0%{transform:scale(0) rotate(-20deg);opacity:0}60%{transform:scale(1.25) rotate(8deg);opacity:1}100%{transform:scale(1) rotate(0)}}
+@keyframes dHeartBeat{0%,100%{transform:scale(1)}14%{transform:scale(1.25)}28%{transform:scale(1)}42%{transform:scale(1.15)}}
+#dHeart{animation:dHeartIn .6s ease forwards;transition:opacity .3s}
+#dHeart.beat svg{animation:dHeartBeat 1.2s ease 2}
+</style>
+<a id="dHeart" href="#donate" aria-label="Donate" class="hidden fixed bottom-5 right-4 z-[60] flex items-center gap-2">
+ <span class="bg-royal text-white text-xs font-bold rounded-full px-3 py-1.5 shadow-lg">Donate</span>
+ <span class="w-12 h-12 rounded-full bg-white shadow-xl border border-lilac2 grid place-items-center">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="#581c87"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+ </span>
+</a>
+<script>
+(function(){
+ var h=document.getElementById('dHeart'),d=document.getElementById('donate');
+ // EDIT HERE: pops up after 2 seconds, then beats every 15 seconds
+ setTimeout(function(){h.classList.remove('hidden')},4000);
+ setInterval(function(){h.classList.remove('beat');void h.offsetWidth;h.classList.add('beat')},15000);
+ // hides itself while the visitor is on the Donate section
+ addEventListener('scroll',function(){if(!d)return;var r=d.getBoundingClientRect(),on=r.top<innerHeight&&r.bottom>0;h.style.opacity=on?'0':'1';h.style.pointerEvents=on?'none':'auto'},{passive:true});
+})();
 
 <script>
 const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
@@ -402,29 +424,6 @@ $$('.copy').forEach(b=>b.onclick=async()=>{
  const o=b.textContent;b.textContent='Copied!';setTimeout(()=>b.textContent=o,1500);
 });
 </script>
- 
-<!-- DONATE HEART BUTTON -->
-<style>
-@keyframes dHeartIn{0%{transform:scale(0) rotate(-20deg);opacity:0}60%{transform:scale(1.25) rotate(8deg);opacity:1}100%{transform:scale(1) rotate(0)}}
-@keyframes dHeartBeat{0%,100%{transform:scale(1)}14%{transform:scale(1.25)}28%{transform:scale(1)}42%{transform:scale(1.15)}}
-#dHeart{animation:dHeartIn .6s ease forwards;transition:opacity .3s}
-#dHeart.beat svg{animation:dHeartBeat 1.2s ease 2}
-</style>
-<a id="dHeart" href="#donate" aria-label="Donate" class="hidden fixed bottom-5 right-4 z-[60] flex items-center gap-2">
- <span class="bg-royal text-white text-xs font-bold rounded-full px-3 py-1.5 shadow-lg">Donate</span>
- <span class="w-12 h-12 rounded-full bg-white shadow-xl border border-lilac2 grid place-items-center">
-  <svg width="26" height="26" viewBox="0 0 24 24" fill="#581c87"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
- </span>
-</a>
-<script>
-(function(){
- var h=document.getElementById('dHeart'),d=document.getElementById('donate');
- // EDIT HERE: pops up after 2 seconds, then beats every 15 seconds
- setTimeout(function(){h.classList.remove('hidden')},4000);
- setInterval(function(){h.classList.remove('beat');void h.offsetWidth;h.classList.add('beat')},15000);
- // hides itself while the visitor is on the Donate section
- addEventListener('scroll',function(){if(!d)return;var r=d.getBoundingClientRect(),on=r.top<innerHeight&&r.bottom>0;h.style.opacity=on?'0':'1';h.style.pointerEvents=on?'none':'auto'},{passive:true});
-})();
  
 </script>
 </body>
