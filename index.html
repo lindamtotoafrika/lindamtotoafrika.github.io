@@ -218,9 +218,9 @@ Sometimes, changing a child's life begins with giving them a safe place to call 
  <div class="rv max-w-2xl"><p class="eyebrow">Support Through Merch</p><h2 class="h2">Wear the cause. Fund a child’s future.</h2>
  <p class="mt-4 text-zinc-600 leading-relaxed">Every item you buy supports our work. <b class="text-royal">Get a free 2027 calendar with every purchase.</b></p></div>
  <div id="shop-grid" class="mt-12 grid grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6"></div>
- <!-- EDIT HERE: calendar image (6_calendar_2027.png) -->
+ <!-- EDIT HERE: calendar image (calendar2027.jpg) -->
  <div class="rv mt-6 flex items-center gap-4 sm:gap-6 bg-white rounded-3xl border-2 border-dashed border-royal p-4 sm:p-6">
-  <div class="ph w-24 h-24 sm:w-32 sm:h-32 rounded-2xl overflow-hidden shrink-0"><img src="6_calendar_2027.png" alt="2027 calendar" class="w-full h-full object-cover" onerror="this.style.display='none'"></div>
+  <div class="ph w-24 h-24 sm:w-32 sm:h-32 rounded-2xl overflow-hidden shrink-0"><img src="calendar2027.jpg" alt="2027 calendar" class="w-full h-full object-cover" onerror="this.style.display='none'"></div>
   <div><span class="text-[11px] font-extrabold bg-royal text-white rounded-full px-3 py-1">FREE GIFT</span><h3 class="mt-2 text-lg sm:text-xl font-extrabold">2027 Wall Calendar</h3><p class="text-sm text-zinc-600">Free with every merchandise purchase.</p></div>
  </div>
  <div class="rv mt-6 card !p-7 bg-ink text-white">
@@ -304,19 +304,59 @@ Sometimes, changing a child's life begins with giving them a safe place to call 
 </section>
 
 <!-- CONTACT -->
-<section id="contact" class="bg-lilac/70"><div class="max-w-3xl mx-auto px-5 py-20">
- <div class="rv"><p class="eyebrow">Get Involved</p><h2 class="h2">Partner, volunteer or report a child in need.</h2></div>
- <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="rv mt-10 bg-white rounded-[2rem] p-6 sm:p-9 grid gap-4 shadow-xl shadow-royal/10">
-  <input type="hidden" name="form-name" value="contact"><p class="hidden"><label>Leave blank <input name="bot-field"></label></p>
-  <input required name="name" placeholder="Full name" class="inp">
-  <input required type="email" name="email" placeholder="Email" class="inp">
-  <input name="phone" placeholder="Phone / WhatsApp" class="inp">
-  <select name="interest" class="inp"><option>Donate / Sponsor a Child</option><option>Partner Children’s Home</option><option>Volunteer / Counselor</option><option>Report a Child in Need</option></select>
-  <textarea required name="message" rows="4" placeholder="Your message" class="inp"></textarea>
-  <button class="btn btn-p">Send Message</button>
- </form>
-</div></section>
-</main>
+<form action="https://formsubmit.co/lindamtotoafrika@gmail.com" method="POST">
+
+  <input type="hidden" name="_subject" value="New Enquiry - Linda Mtoto Afrika">
+  <input type="hidden" name="_captcha" value="true">
+
+  <div class="mb-4">
+    <label>Full Name</label>
+    <input type="text" name="Full Name" required
+      placeholder="Enter your full name"
+      class="w-full p-3 border rounded-lg">
+  </div>
+
+  <div class="mb-4">
+    <label>Email Address</label>
+    <input type="email" name="Email" required
+      placeholder="Enter your email"
+      class="w-full p-3 border rounded-lg">
+  </div>
+
+  <div class="mb-4">
+    <label>Phone Number</label>
+    <input type="tel" name="Phone Number"
+      placeholder="Enter your phone number"
+      class="w-full p-3 border rounded-lg">
+  </div>
+
+  <div class="mb-4">
+    <label>Subject</label>
+    <select name="Enquiry Subject" required
+      class="w-full p-3 border rounded-lg">
+      <option value="">Select an enquiry subject</option>
+      <option>Volunteer Registration</option>
+      <option>Child Sponsorship</option>
+      <option>Donations</option>
+      <option>Partnerships</option>
+      <option>General Enquiry</option>
+    </select>
+  </div>
+
+  <div class="mb-4">
+    <label>Your Message</label>
+    <textarea name="Message" required
+      placeholder="Write your message here..."
+      class="w-full p-3 border rounded-lg"
+      rows="5"></textarea>
+  </div>
+
+  <button type="submit"
+    class="w-full bg-purple-600 text-white p-3 rounded-lg">
+    Submit Enquiry
+  </button>
+
+</form>
 
 <!-- FOOTER -->
 <footer class="bg-ink text-zinc-300">
